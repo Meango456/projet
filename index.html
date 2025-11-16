@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrick Shop</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --violet: #4B0082;
+      --noir: #212121;
+    }
+
+    body {
+      margin-top: 80px;
+      background-color: #f8f9fa;
+    }
+
+    .bg-violet { background-color: var(--violet) !important; }
+    .text-violet { color: var(--violet) !important; }
+    .btn-violet {
+      background-color: var(--violet);
+      color: #fff;
+      border-radius: 30px;
+      border: none;
+    }
+    .btn-violet:hover {
+      background-color: #2e004d;
+    }
+    .toast-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 9999;
+    }
+    .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="bg-dark text-white py-3">
+    <div class="container d-flex align-items-center">
+      <img src="logo patrick shop.jpeg" alt="logo" class="me-3 rounded" style="height: 90px;">
+      <h1 class="m-0 fw-bold">Patrick Shop</h1>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-violet fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="index.html">Accueil</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+        
+          <li class="nav-item"><a class="nav-link text-white" href="index (2).html">Homme</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index (3).html">Femme</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index (4).html">Enfant</a></li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2 rounded-pill" type="search" placeholder="Recherche d'article...">
+          <button class="btn btn-light text-dark rounded-pill" type="submit">Rechercher</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  
+  <main class="container my-5">
+    <section class="text-center mb-5">
+      <h2 class="text-violet">Bienvenue Chez Patrick Shop</h2>
+      <div class="alert alert-dark">
+        <p>Découvrez notre large gamme d'articles de qualité à des prix compétitifs.</p>
+        <p>Nos articles sont catégorisés pour hommes, femmes et enfants afin de mieux répondre à vos besoins.</p>
+      </div>
+      
+    </section>
+
+    
+    </div>
+  </main>
+  <div class="row g-4">
+  <!-- Produit 1 -->
+  <div class="col-md-4">
+    <div class="card shadow h-100">
+      <img src="image homme.jpg" class="card-img-top" alt="Veste Homme">
+      <div class="card-body text-center">
+        <h5 class="card-title">Veste Homme</h5>
+        <p>Prix : <strong>30.000F</strong> </p>
+        <button class="btn btn-violet ajouter-panier">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Produit 2 -->
+  <div class="col-md-4">
+    <div class="card shadow h-100">
+      <img src="image robe femme.jpg" class="card-img-top" alt="Robe Femme">
+      <div class="card-body text-center">
+        <h5 class="card-title">Robe Femme</h5>
+        <p>Prix : <strong>30.000F</strong></p>
+        <button class="btn btn-violet ajouter-panier">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- Produit 3 -->
+  <div class="col-md-4">
+    <div class="card shadow h-100">
+      <img src="pull enfant.jpg" class="card-img-top" alt="Pull Enfant">
+      <div class="card-body text-center">
+        <h5 class="card-title">Pull Enfant</h5>
+        <p>Prix : <strong>4.500F</strong></p>
+        <button class="btn btn-violet ajouter-panier">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Promotions -->
+<section class="container my-5">
+  <h3 class="text-center text-violet mb-4"> Promotions du mois</h3>
+  <div class="row g-4">
+    
+    <!-- Promo 1 -->
+    <div class="col-md-4">
+      <div class="card shadow position-relative">
+        <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+        <img src="campus adida.jpg" class="card-img-top" alt="Chaussures Homme">
+        <div class="card-body text-center">
+          <h5 class="card-title">Chaussures Homme</h5>
+          <p><del>15.000F</del> <strong class="text-violet">12.000F</strong></p>
+          <button class="btn btn-violet ajouter-panier">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promo 2 -->
+    <div class="col-md-4">
+      <div class="card shadow position-relative">
+        <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-2">-30%</span>
+        <img src="sac tendance.jpg" class="card-img-top" alt="Sac tendance">
+        <div class="card-body text-center">
+          <h5 class="card-title">Sac tendance</h5>
+          <p><del>10.000F</del> <strong class="text-violet">7.000F</strong></p>
+          <button class="btn btn-violet ajouter-panier">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promo 3 -->
+    <div class="col-md-4">
+      <div class="card shadow position-relative">
+        <span class="badge bg-success position-absolute top-0 start-0 m-2">-15%</span>
+        <img src="parfum femme.jpg" class="card-img-top" alt="Parfum Femme">
+        <div class="card-body text-center">
+          <h5 class="card-title">Parfum Femme</h5>
+          <p><del>5.000F</del> <strong class="text-violet">4.250F</strong></p>
+          <button class="btn btn-violet ajouter-panier">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+  
+  <!-- Avis Clients -->
+  <section class="container my-5">
+    <h3 class="text-center text-violet mb-4">Ce que disent nos clients</h3>
+    <div id="carouselAvis" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <blockquote class="blockquote">
+            <p>"Livraison rapide et produit conforme à la description."</p>
+            <footer class="blockquote-footer">Aïcha, Abidjan</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote">
+            <p>"Très satisfait de la qualité des vêtements."</p>
+            <footer class="blockquote-footer">Moussa, Bouaké</footer>
+          </blockquote>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselAvis" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselAvis" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  
+  <section class="container my-5 text-center">
+    <h3 class="text-violet mb-3"> Abonnez-vous </h3>
+    <form class="row justify-content-center g-2" onsubmit="inscriptionNewsletter(event)">
+      <div class="col-md-6">
+        <input type="email" class="form-control rounded-pill" id="emailNewsletter" placeholder="Votre email" required>
+      </div>
+      <div class="col-md-2">
+        <button type="submit" class="btn btn-violet rounded-pill w-100">S'inscrire</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5 bg-light text-center">
+    <div class="container">
+      <h3 class="text-violet mb-3">Contactez-nous</h3>
+      <p> +225 05 44 74 30 68 (Mr Patrick Meango)</p>
+      <p> Yopougon Koweit, Abidjan, Côte d'Ivoire</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 Patrick Shop | Tous droits réservés</p>
+  </footer>
+
+  <!-- Toast -->
+<div class="toast-container">
+  <div id="toastPanier" class="toast align-items-center text-white bg-violet border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body"> Article ajouté au panier !</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript Interactions -->
+<script>
+  // Toast Bootstrap
+  const toastPanier = new bootstrap.Toast(document.getElementById('toastPanier'));
+
+  // Compteur panier
+  let compteurPanier = 0;
+
+  // Ajout au panier
+  document.querySelectorAll('.ajouter-panier').forEach(btn => {
+    btn.addEventListener('click', () => {
+      compteurPanier++;
+      toastPanier.show();
+      console.log("Articles ajoutés au panier : " + compteurPanier);
+    });
+  });
+
+  
+  function inscriptionNewsletter(e) {
+    e.preventDefault();
+    const email = document.getElementById("emailNewsletter").value.trim();
+    if (email) {
+      alert("✅ Merci ! Vous êtes inscrit à la newsletter.");
+      document.getElementById("emailNewsletter").value = "";
+    }
+  }
+</script>
+</body>
+</html>
+
+ 
